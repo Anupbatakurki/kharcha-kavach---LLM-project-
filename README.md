@@ -115,4 +115,4 @@ tests/          pytest
 Room, doctor and procedure fees for cash patients are mostly not price-regulated nationally,
 so they are only compared with CGHS/HBP rates (amber). Non-scheduled medicines are checked
 against MRP only. Scheme card status comes from the user. Handwritten or damaged bills give
-grey lines. Nothing here is legal or medical advice; the hospital or an authority decides.
+grey lines.
